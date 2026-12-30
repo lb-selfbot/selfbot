@@ -37,7 +37,7 @@ require (
 
 require (
 	github.com/Dharmey747/quic-go-utls v1.0.3-utls // indirect
-	github.com/andybalholm/brotli v1.1.1 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/atotto/clipboard v0.1.4 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/bogdanfinn/utls v1.7.3-barnius // indirect
